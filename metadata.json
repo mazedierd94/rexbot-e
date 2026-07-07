@@ -1,0 +1,5 @@
+{
+  "name": "RATZAR FANATICS",
+  "description": "Une mini app Telegram pour parcourir un catalogue de produits géré via un bot admin, avec redirection vers un gestionnaire de commandes.",
+  "requestFramePermissions": []
+}
